@@ -1,0 +1,14 @@
+{
+  "note": "Giam synth xuong 100 (bo anh dem va suong mu) va tang real=3 de can bang anh that.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
