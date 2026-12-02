@@ -1,5 +1,6 @@
 {
   "name": "thu2",
+  "protocol": 2,
   "seed": 0,
   "config": {
     "note": "Giam synth xuong 100 (bo anh dem va suong mu) va tang real=3 de can bang anh that.",
@@ -21,59 +22,59 @@
     "augmented": 0
   },
   "device": "0",
-  "train_seconds": 74,
+  "train_seconds": 69,
   "labels": "54385197522d",
   "metrics": {
     "test_real": {
       "person": {
         "support": 26,
-        "tp": 16,
-        "fp": 10,
-        "ap50": 58.6,
-        "recall": 61.5,
-        "precision": 61.5
+        "tp": 9,
+        "fp": 5,
+        "ap50": 46.0,
+        "recall": 34.6,
+        "precision": 64.3
       },
       "car": {
         "support": 107,
-        "tp": 63,
-        "fp": 16,
-        "ap50": 65.8,
-        "recall": 58.9,
-        "precision": 79.7
+        "tp": 62,
+        "fp": 14,
+        "ap50": 62.5,
+        "recall": 57.9,
+        "precision": 81.6
       },
       "all": {
         "support": 133,
-        "tp": 79,
-        "fp": 26,
-        "ap50": 62.2,
-        "recall": 59.4,
-        "precision": 75.2
+        "tp": 71,
+        "fp": 19,
+        "ap50": 54.2,
+        "recall": 53.4,
+        "precision": 78.9
       }
     },
     "test_synth": {
       "person": {
         "support": 26,
         "tp": 25,
-        "fp": 0,
-        "ap50": 99.7,
+        "fp": 1,
+        "ap50": 99.6,
         "recall": 96.2,
-        "precision": 100.0
+        "precision": 96.2
       },
       "car": {
         "support": 22,
-        "tp": 21,
+        "tp": 22,
         "fp": 1,
-        "ap50": 95.5,
-        "recall": 95.5,
-        "precision": 95.5
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
       },
       "all": {
         "support": 48,
-        "tp": 46,
-        "fp": 1,
-        "ap50": 97.6,
-        "recall": 95.8,
-        "precision": 97.9
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 95.9
       }
     }
   }
